@@ -17,4 +17,17 @@ Jag har arbetat med ett ER-diagram, fixat mina mappar och filer för slutprojekt
 Jag blev osäker på om hur jag skulle arbeta med relationen mellan attraktioner och användare, så därför skapade jag mitt ER-diagram så att jag vet vad som ska göras.
 
 ### Vad ska jag göra nästa gång?
-Nästa gång vill jag fortsätta med min kod, skapa en databas och eventuellt.
+Nästa gång vill jag fortsätta med min kod och skapa en databas.
+
+---
+
+## 2018-03-29
+
+### Vad har jag gjort?
+Jag har fortsatt med min kod, skapat lite nya filer, skapat en databas och redigerat  in projektplanering på Classroom.
+
+### Vad var svårt? / Vad fick jag problem med?
+Jag insåg att jag inte hade någon mjukvara för att skapa min databas, så jag blev tvungen att installera DB Browser på min dator under lektionen så att jag kunde börja jobba på databasen.
+
+### Vad ska jag göra nästa gång?
+Jag vill fortsätta skriva kod nästa vecka, mer specifikt kod för min databas. Det kanske också händer att jag fortsätter finslipa på min projektplanering.
