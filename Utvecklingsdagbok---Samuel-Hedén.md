@@ -31,3 +31,15 @@ Jag insåg att jag inte hade någon mjukvara för att skapa min databas, så jag
 
 ### Vad ska jag göra nästa gång?
 Jag vill fortsätta skriva kod nästa vecka, mer specifikt kod för min databas. Det kanske också händer att jag fortsätter finslipa på min projektplanering.
+
+---
+
+## 2018-04-12
+### Vad har jag gjort?
+Jag har fortsatt arbeta med min kod. Jag har dessutom gjort lite funktioner i min Module-fil.
+
+### Vad var svårt? / Vad fick jag problem med?
+Jag fick svårigheter med att skriva kod som kopplar min databas till applikationen. Det blev också lite svårigheter med att få inloggningsprocessen att fungera.
+
+### Vad ska jag göra nästa gång?
+Nästa gång vill jag slutföra mina funktioner och koppla databasen till applikationen. Dessutom vill jag fixa allt som inte funkade med inloggningen.
