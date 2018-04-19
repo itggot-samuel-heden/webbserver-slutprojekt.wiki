@@ -43,3 +43,15 @@ Jag fick svårigheter med att skriva kod som kopplar min databas till applikatio
 
 ### Vad ska jag göra nästa gång?
 Nästa gång vill jag slutföra mina funktioner och koppla databasen till applikationen. Dessutom vill jag fixa allt som inte funkade med inloggningen.
+
+---
+
+## 2018-04-19
+### Vad har jag gjort?
+Jag har kopplats databasen till applikationen och fortsatt arbeta på mina funktioner i min module.
+
+### Vad var svårt? / Vad fick jag problem med?
+Jag blev osäker på om min kod var korrekt i syntax, så jag bad om hjälp från läraren. Jag fick då hjälp med att förstå vad jag gjorde när jag kodade och kunde på så sätt fixa lite syntaxfel.
+
+### Vad ska jag göra nästa gång?
+Nästa gång vill jag satsa på att slutföra funktioner och se över inloggningen.
