@@ -55,3 +55,15 @@ Jag blev osäker på om min kod var korrekt i syntax, så jag bad om hjälp frå
 
 ### Vad ska jag göra nästa gång?
 Nästa gång vill jag satsa på att slutföra funktioner och se över inloggningen.
+
+---
+
+## 2018-04-26
+### Vad har jag gjort?
+Idag har jag jobbat vidare med mina funktioner och fixat så att man nu kan registrera sig. Dessutom har jag fixat så att användaren registrerar sig med sin data om längd och ålder.
+
+### Vad var svårt? / Vad fick jag problem med?
+Jag lyckades inte få användaren att kunna vara inloggad.
+
+### Vad ska jag göra nästa gång?
+Vid nästa tillfälle vill jag fixa min kod så att man kan stanna inloggad och se vilka attraktioner man får och inte får åka genom att jämföra användarens data om längd och ålder med attraktionens längd och ålders-gräns.
