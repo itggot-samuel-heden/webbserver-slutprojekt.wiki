@@ -67,3 +67,15 @@ Jag lyckades inte få användaren att kunna vara inloggad.
 
 ### Vad ska jag göra nästa gång?
 Vid nästa tillfälle vill jag fixa min kod så att man kan stanna inloggad och se vilka attraktioner man får och inte får åka genom att jämföra användarens data om längd och ålder med attraktionens längd och ålders-gräns.
+
+---
+
+## 2018-05-02
+### Vad har jag gjort?
+Idag har jag frågat om lite hjälp från en vän med min kodning och har på så sätt fått en massa saker gjort. För det första fixade jag inloggningssystemet så att användarna nu kan logga in och logga ut. Jag kodade också alla funktioner som krävdes för att användaren ska kunna se vilka attraktioner hen får åka. Dessutom har jag lagt till ett system som låter användaren köpa Quick Pass-biljetter.
+
+### Vad var svårt? / Vad fick jag problem med?
+Jag insåg att min funktion som kollade vilka attraktioner användaren får åka inte var en många-till-många-relation, utan en många-till-en-relation. Jag ville gärna ha med en funktion som kräver en sådan funktion, så därför skapade jag ett biljettsystem som utnyttjar en många-till-många-relation.
+
+### Vad ska jag göra nästa gång?
+Jag vill uppdatera min arbetsplan och mina ER-diagram. Om jag hinner vill jag dessutom arbeta på mitt CSS för att få hemsidan att se snyggare ut.
