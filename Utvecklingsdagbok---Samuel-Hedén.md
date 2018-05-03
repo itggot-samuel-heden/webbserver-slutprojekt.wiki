@@ -79,3 +79,13 @@ Jag insåg att min funktion som kollade vilka attraktioner användaren får åka
 
 ### Vad ska jag göra nästa gång?
 Jag vill uppdatera min arbetsplan och mina ER-diagram. Om jag hinner vill jag dessutom arbeta på mitt CSS för att få hemsidan att se snyggare ut.
+
+## 2018-05-03
+### Vad har jag gjort?
+Idag har jag fixat mina nya ER-diagram och dessutom fixat lite i min kod så att sidornas layout blev lite enklare att orientera sig igenom.
+
+### Vad var svårt? / Vad fick jag problem med?
+Jag fick lite problem med att skapa nya konton, och kom till slutsatsen att jag hade fel i min kod. Jag rättade till koden så att inloggningsprocessen nu fungerar.
+
+### Vad ska jag göra nästa gång?
+Det här var mitt sista tillfälle som jag arbetade med koden i sig. Framöver ska jag lämna in min projektbeskrivning, min kod via GitHub och en inspelning på min applikation. 
